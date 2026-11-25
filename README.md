@@ -51,7 +51,7 @@ En esta fase, la opción «Jugar» del menú solo muestra un mensaje. La partida
 
 ## Video explicativo
 
-[Ver video (máx. 5 min)](PEGAR-ENLACE-AQUI)
+[Ver video (máx. 5 min)]((https://drive.google.com/file/d/1WOQP0rOALb9Jrgjky9W7Lhd1xEhLBw_3/view?usp=sharing))
 
 Muestra el menú, la validación con una jugada inválida, el fin de la partida y cómo se tradujo un diagrama de la Fase 2 a código.
 
